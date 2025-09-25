@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+body{
+    background-color: black;
+}
+header{
+    background-color: rgb(40, 38, 38);
+}
+h2{
+    color: red;
+    text-align: center;
+    padding: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+nav{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+section{
+    background-image: url(https://images.pexels.com/photos/841130/pexels-photo-841130.jpeg?cs=srgb&dl=action-athlete-barbell-841130.jpg&fm=jpg);
+    height: 500px;
+    background-size: cover;
+   
+
+}
+h1{
+    color: white;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.825);
+    background-size: cover;
+    width: 600px;
+    padding: 10px;
+    margin: 200px 0px 0px 400px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+article{
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    background-color: black;
+
+}
+.k,.l,.m{
+    color: white;
+    width: 200px;
+    padding: 20px;
+    height: 80px;
+    border-radius: 10px;
+    background-color: rgb(21, 21, 21);
+}
+h3{
+    color: red;
+    text-align: center;
+}
+h4{
+    color: red;
+    text-align: center;
+    
+}
+h5{
+    color: white;
+    text-align: center;
+
+}
+footer{
+    background-color: rgb(21, 21, 21);
+    padding: 20px;
+}
